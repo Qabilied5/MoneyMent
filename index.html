@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyMent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <h1>MoneyMent</h1>
+        <div class="input">
+            <div class="input-field">
+                <label for="">Keterangan</label>
+                <input id="input-keterangan" type="text" placeholder="Nama Keterangan (Cicilan Motor)">
+            </div>
+            <div class="input-field">
+                <label for="">Jumlah Cicilan</label>
+                <input id="input-price" type="text" placeholder="(10,000)">
+            </div>
+            <div class="input-field">
+                <label for="">Sisa Bulan</label>
+                <input id="tanggal" type="text" placeholder="(1-99)">
+            </div>
+
+            
+            <button id="addButton">Add</button>
+            <button id="kalkulasiButton">Kalkulasi Bulan Depan</button>
+            <button id="editButton">Edit Table</button>
+        </div>
+        
+        <div class="detail-keuangan">
+            <h2>Tagihan Sekarang</h2>
+            <table id="keuangan-table" class="table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Keterangan</th>
+                        <th>Cicilan</th>
+                        <th>Bulan</th>
+                        <th>Total</th>
+                        <th class="action-col hidden-tbl">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="keuangan-body">
+                    <!-- Data    -->
+                </tbody>
+            </table>
+            <h3 class="subtotal-all">SubTotal = <span id="subtotal-all"></span></h4>
+            <h3 class="subtotal-all">Pembayaran Bulan Ini = <span id="subtotal-payment-month" class="span-important"></span></h4>
+        </div>
+
+        <div class="detail-keuangan-next">
+            <h2>Bulan Selanjutnya</h2>
+            <table id="keuangan-table-next" class="table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Keterangan</th>
+                        <th>Cicilan</th>
+                        <th>Bulan</th>
+                        <th>Total</th>
+                        <th class="action-col hidden-tbl">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="keuangan-body-next">
+                    <!-- Data    -->
+                </tbody>
+            </table>
+            <h3 class="subtotal-all">SubTotal = <span id="subtotal-all-next-month"></span></h4>
+            <h3 class="subtotal-all">Pembayaran Bulan Ini = <span id="subtotal-payment-next-month" class="span-important"></span></h4>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

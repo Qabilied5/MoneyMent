@@ -1,0 +1,157 @@
+@font-face {
+    font-family: 'Aloe Bold';
+    src: url(../font/aloevera/Aloevera-Bold.otf);
+}
+@font-face {
+    font-family: 'Aloe Medium';
+    src: url(../font/aloevera/Aloevera-Medium.otf);
+}
+@font-face {
+    font-family: 'Aloe Regular';
+    src: url(../font/aloevera/Aloevera-Regular.otf);
+}
+@font-face {
+    font-family: 'Aloe Thin';
+    src: url(../font/aloevera/Aloevera-Thin.otf);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Aloe Regular';
+}
+
+label{
+    font-size: 2vh;
+}
+
+body{
+    padding: 8vh 0vh;
+    background: linear-gradient(to bottom, #00c6ff, #0072ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+}
+
+.main{
+        gap: 4vh;
+        box-sizing: border-box;
+        padding: 3vh 0vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+        height: auto;
+        width: 40vh;
+        border-radius: 30px;
+        border: solid 1.5px rgb(192, 192, 192);
+}
+
+input::placeholder{
+    color: #888;
+    opacity: 0.4;
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-field{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3vh;
+}
+
+.input-field input{
+    margin-right: auto;
+    padding: 0px 5px;
+    font-size: 20px;
+    width: 40vh;
+    height: 4.5vh;
+    border-radius: 5px;
+}
+
+.input-field label{
+    margin-right: auto;
+    height: 2.5vh;
+    border-radius: 5px;
+}
+
+button{
+    border-radius: 10px;
+    height: 30px;
+    border: none;
+    background-color: #3a73b8;
+    -webkit-text-fill-color: white;
+}
+
+.delete-btn{
+    background-color: rgb(196, 36, 36);
+    width: 100%;
+    border-radius: 0.2;
+    border: none;
+}
+
+#kalkulasiButton{
+    background-color:   rgb(215, 76, 76);
+}
+
+table {
+    border: 1px solid black;
+    width: 100%;
+    border-collapse: collapse;width: 90vh;
+}
+
+
+th, td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid black;
+}
+
+.hidden-tbl{
+    display: none;
+}
+
+.detail-keuangan{
+    /* display: none; */
+    display: flex;
+    flex-direction: column;
+    gap: 0.7vh;
+}
+
+.detail-keuangan-next{
+    /* display: none; */
+    display: flex;
+    flex-direction: column;
+    gap: 0.7vh;
+}
+
+.subtotal-all{
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.span-important{
+    -webkit-text-fill-color: red;
+}
+
+@media screen and (min-width: 800px){   
+    .main{
+        gap: 4vh;
+        box-sizing: border-box;
+        padding: 3vh 0vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+        height: auto;
+        width: 130vh;
+        border-radius: 30px;
+        border: solid 1.5px rgb(192, 192, 192);
+    }
+}
